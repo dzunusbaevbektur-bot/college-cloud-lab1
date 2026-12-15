@@ -1,0 +1,19 @@
+name: Laboratory Automation
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  lab:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Start
+        run: echo "Laboratory started"
+
+      - name: Check project
+        run: echo "GitHub Actions works successfully"
+
+      - name: Finish
+        run: echo "Laboratory completed"
